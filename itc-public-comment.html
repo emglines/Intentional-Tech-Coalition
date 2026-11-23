@@ -561,7 +561,11 @@ b.querySelector('.ubar-x').addEventListener('click',function(){b.hidden=true;try
     { iso: "2026-10-21", time: "6:00 pm", loc: "EGB @ CMS Library" },
     { iso: "2026-11-04", time: "6:00 pm", loc: "Carlisle Town Hall" },
     { iso: "2026-12-02", time: "6:00 pm", loc: "Ripley" },
-    { iso: "2026-12-16", time: "6:00 pm", loc: "EGB @ CMS Library" }
+    { iso: "2026-12-16", time: "6:00 pm", loc: "Ripley" },
+    { iso: "2027-01-13", time: "6:00 pm", loc: "Ripley" },
+    { iso: "2027-01-27", time: "6:00 pm", loc: "EGB @ CMS Library" },
+    { iso: "2027-02-03", time: "6:00 pm", loc: "Ripley" },
+    { iso: "2027-02-24", time: "6:00 pm", loc: "EGB @ CMS Library" }
   ];
   var today = new Date().toISOString().slice(0, 10);
   var next = meetings.find(function(m){ return m.iso >= today; });
