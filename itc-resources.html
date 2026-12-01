@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Dec 1, 2026: Coffee & Conversation band (#next-event, Fri Dec 11, 10:30 am, Trustees' Room, Concord Free Public Library) under the page heading; flyer itc-community-coffee-flyer.pdf; "Invite friends" opens a prefilled email draft (no recipient); "Watch the recording" links the Nov 17 YouTube video (Minuteman Media Network) in the band and the email; band hides itself after Dec 11. -->
 <!-- Nov 18, 2026: Horvath event pieces retired; "Three urgent steps" banner (ubar) links to itc-petition.html; CMS AI request removed sitewide. -->
 <!-- itc-resources, v21, October 25, 2026. Childcare deadline Nov 10. Horvath pop-up added (same as homepage; once per browser, off after Nov 17). "Hear him in his own words" links under the photo (Senate testimony, TEDx Youth, AEI, more media), from the TLO page. Event band wording pulled from turninglifeon.org/jch.html: TLO blurb, "What you'll take home" topics with their one-line descriptions, audience line; Wellesley venue now Hardy Elementary School, 293 Weston Road (presented by Wellesley Mothers Forum); Concord tag "In partnership with"; partner line matches TLO (presented by TLO and LEF; hosted by WMF, ITC, Lex Kids Be Kids; community partners Beyond Screens Wellesley and Open Door Education kept at Emily's request; event confirmed free). v20: October 20, 2026. Event band checked against the updated flyer and turninglifeon.org/jch: topics now the flyer's three; bio line uses Four Norms' "more than 30 countries" (the "1,000 schools" claim is no longer on TLO's page); Concord street address added; Wellesley shown as Wellesley Hills, venue to be announced; Register for Wellesley goes straight to its Four Norms page; Wellesley Education Foundation dropped from partners (not on flyer). On phones the headshot now sits under the title and speaker line, before the blurb. v19: October 19, 2026. Childcare interest line (ages 5 to 12, reply by Nov 1) on the Concord night card, linking to itc-childcare-interest.html. v18: October 19, 2026. Event band recolored to Turning Life On slate (#2E3E4E) with teal accents, matching the flyer. v17: October 19, 2026. v17: the Oct 15 flyer band is replaced by a plum featured band (.jch, id #next-event) for the Nov 16/17 Dr. Jared Cooney Horvath event (Concord registration on Four Norms, Learn more to turninglifeon.org/jch, headshot itc-horvath-headshot.jpg). Tools & materials now holds seven ITC documents in For school / For home groups; a "Speak up for your child" apricot-tint panel holds the consent guide, elementary asks and middle asks for parents advocating for their own child. Turning Life On's Your Consent Counts card removed (credited on the consent guide card). Tech-Wise Arlington added to Websites. Apricot accent on Join us, Send a recommendation, Read it links. Shelf notes run full column width. Previously v16, October 2, 2026. v16: featured event is now a two-column layout (.ev-layout): a sticky intro column on the left carrying the eyebrow, the blurb (moved out of the flyer card, where it was never part of the print piece), and the Get directions / Print the flyer buttons; the flyer card sits right at roughly 1.38fr. The card is smaller than in v15 and its internal padding and type scale down with it, but the surrounding forest band is no longer empty at the sides. When/Where strip switched to auto 1fr with the date set nowrap so "Thursday, October 15" holds one line. Mobile (<=760px) collapses to one column, intro first; <=560px tightens padding further, lets the tagline wrap, and makes the two buttons full width. Verified clean at 1280, 390 and 320px. Previously v15, October 1, 2026. v15: the featured event (.evfeat) is now a flyer-matched card that mirrors the printed "Navigating tech at home and school" flyer (ITC-Navigating-Tech-Flyer-Oct15_v2.pdf), so print and web read as one piece: forest header band with the Venn mark, wordmark and "Connected by choice"; bold sans two-line title; sage When/Where strip; cream body carrying the flyer illustration rebuilt as inline SVG (no raster asset, no new font), the blurb, and the numbered "What we'll cover" list; plum footer with "No registration required", Get directions, and a Print the flyer link to itc-navigating-tech-flyer.pdf (stable filename, copy of the v2 flyer). The flyer's QR code is deliberately omitted on the web. Section id #next-event preserved: itc-homepage.html and itc-take-action.html link to it. Old .ev-grid/.ev-details/.ev-note styles removed. Previously v14, October 1, 2026. v14: added Turning Life On's Your Consent Counts guide to the Tools & materials shelf; tool cards now name their publisher, since the shelf holds work from more than one organization. Previously v13, October 1, 2026. v13: removed the Articles & research, Podcasts, and Events nearby shelves; added a "Tools & materials we've made" shelf above Start here, holding ITC-authored documents, first entry the EdTech working glossary (itc-edtech-glossary.pdf, stable filename so version bumps do not break the link). Previously v12, September 29, 2026. Stable filename: version tracked here, not in the filename. URL stays itc-resources.html even though the page is now titled "Resources & Events". Session arc: page retitled Resources & Events across nav and footer sitewide; new forest-green featured event band (.evfeat) sits between pagehead and criteria, carrying ITC's own upcoming event with flyer-matched numbered topic list and sage detail panel; the older "Upcoming events" shelf renamed "Events nearby" and reserved for other organizations' events, with a pointer up to ours. Earlier arc: Start here featured block (single SBS Resource Library link); shelves flow into two packed columns; shelf order Websites, Books, Articles, Podcasts (placeholder), Events nearby; podcasts is a coming-soon slot. Websites, Articles, and Books all tightened to one-line descriptions; author/source meta removed from Articles only (Websites keep their short category label); compact evidence tags kept on three preliminary/contested items: "(Working paper.)", "(Preprint, small sample.)", "(Causal strength debated.)". -->
 <html lang="en">
@@ -132,6 +133,24 @@ header{background:rgba(192,202,191,.97);border-bottom:1px solid var(--line);}
 .btn.accent{background:var(--accent);color:var(--accent-ink);}
 .menu .btn.accent{color:var(--accent-ink);}
 .anchor{display:block;scroll-margin-top:24px;}
+/* Dec 11, 2026 Coffee & Conversation band (added Dec 1). Hides itself after Dec 11. */
+.cof{background:var(--paper);padding:48px 0 52px;border-bottom:1px solid var(--line);scroll-margin-top:24px;}
+.cof-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:start;}
+.cof-eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-dk);margin-bottom:12px;}
+.cof h2{font-size:clamp(32px,5vw,50px);line-height:1.04;color:var(--plum);margin-bottom:16px;}
+.cof-blurb{font-size:15.5px;line-height:1.7;margin-bottom:18px;}
+.cof-watch{font-size:14.5px;margin:-4px 0 20px;}
+.cof-watch a{font-weight:700;color:var(--plum);border-bottom:1.5px solid var(--accent);}
+.cof-watch a:hover{border-bottom-color:var(--plum);}
+.cof-pills{display:flex;gap:10px;flex-wrap:wrap;}
+.cof-pills span{background:var(--accent);color:var(--accent-ink);font-size:13.5px;font-weight:600;border-radius:999px;padding:7px 16px;}
+.cof-card{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--forest);border-radius:6px;padding:24px 26px;}
+.cof-card .lbl{display:block;font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--forest-2);margin-bottom:6px;}
+.cof-card .big{display:block;font-family:var(--serif);font-size:clamp(19px,2.2vw,23px);color:var(--plum);line-height:1.25;}
+.cof-card .sm{display:block;font-size:13.5px;line-height:1.5;margin-top:3px;}
+.cof-card .row+.row{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);}
+.cof-card .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
+@media(max-width:760px){.cof-grid{grid-template-columns:1fr;gap:26px;}.cof{padding:36px 0 40px;}}
 .tgroup{margin-top:30px;}
 .tgroup:first-of-type{margin-top:0;}
 .tgroup-h{font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--forest-2);padding-bottom:10px;margin-bottom:14px;border-bottom:1px solid var(--line);}
@@ -306,6 +325,37 @@ b.querySelector('.ubar-x').addEventListener('click',function(){b.hidden=true;try
     <p class="lede">The tools we've written ourselves, and the books and websites that come up again and again when families ask where to start. We keep this list short on purpose: everything here is something we've actually read, used, and would hand to a neighbor.</p>
   </div>
 </section>
+
+<section class="cof" id="next-event" aria-labelledby="cof-h" data-ends="2026-12-11">
+  <div class="wrap">
+    <div class="cof-grid">
+      <div>
+        <span class="cof-eyebrow">Our next gathering &middot; Friday, December 11</span>
+        <h2 id="cof-h">Coffee &amp; Conversation</h2>
+        <p class="cof-blurb">Join the Intentional Tech Coalition for a relaxed community coffee. It's a chance to keep talking about Dr. Jared Cooney Horvath's recent visit and what his insights on learning and the brain could mean for our kids, at home and at school. Whether you were in the audience or weren't able to make it, all are welcome to come share questions, reflections, and ideas with fellow parents, caregivers, and neighbors.</p>
+        <p class="cof-watch">Missed the talk, or want a refresher? <a href="https://www.youtube.com/watch?v=WDxTd9g9TrU" target="_blank" rel="noopener">Watch the recording</a></p>
+        <div class="cof-pills"><span>Open to everyone</span><span>No registration needed</span></div>
+      </div>
+      <div class="cof-card">
+        <div class="row">
+          <span class="lbl">When</span>
+          <span class="big">Friday, December 11</span>
+          <span class="sm">10:30 am</span>
+        </div>
+        <div class="row">
+          <span class="lbl">Where</span>
+          <span class="big">Trustees' Room</span>
+          <span class="sm">Concord Free Public Library<br>129 Main Street, Concord</span>
+        </div>
+        <div class="acts">
+          <a class="btn" href="mailto:?subject=Join%20me%20for%20coffee%3F%20Friday%2C%20Dec%2011&amp;body=Hi%2C%0A%0AI%27m%20going%20to%20a%20community%20coffee%20hosted%20by%20the%20Intentional%20Tech%20Coalition%20and%20thought%20you%20might%20like%20to%20come%20too.%20It%27s%20a%20relaxed%20chance%20to%20talk%20about%20Dr.%20Jared%20Cooney%20Horvath%27s%20recent%20visit%20and%20what%20it%20could%20mean%20for%20our%20kids%2C%20at%20home%20and%20at%20school.%20You%20don%27t%20need%20to%20have%20been%20at%20his%20talk.%20If%20you%20missed%20it%2C%20you%20can%20watch%20it%20here%3A%20https%3A//www.youtube.com/watch%3Fv%3DWDxTd9g9TrU%0A%0AFriday%2C%20December%2011%2C%2010%3A30%20am%0ATrustees%27%20Room%2C%20Concord%20Free%20Public%20Library%2C%20129%20Main%20Street%2C%20Concord%0AOpen%20to%20everyone.%20No%20registration%20needed.%0A%0ADetails%3A%20https%3A//intentionaltechcoalition.org/itc-resources.html%23next-event%0A%0AHope%20to%20see%20you%20there%21">Invite friends</a>
+          <a class="btn ghost" href="itc-community-coffee-flyer.pdf" target="_blank" rel="noopener">Print the flyer</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<script>(function(){var b=document.getElementById('next-event');if(!b)return;var d=new Date(),t=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(t>b.getAttribute('data-ends'))b.hidden=true;})();</script>
 
 
 <section class="criteria">

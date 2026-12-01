@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <!-- Nov 18, 2026: Horvath event pieces retired; "Three urgent steps" banner (ubar) links to itc-petition.html; CMS AI request removed sitewide. -->
+<!-- Dec 1, 2026: Coffee & Conversation card (Fri Dec 11) leads the Gatherings grid, links to itc-resources.html#next-event and the Nov 17 YouTube recording, removes itself after Dec 11. -->
 <!-- itc-at-home, v13, October 26, 2026. Questions section rewritten: "all my friends" answer with Concord's Data and events, phone or smartwatch question with the comparison guide, internet consent guide on the EdTech question, family handout on the modeling question. v12: October 19, 2026. "You're part of a shift" section after the promise strip: three home measures from the 2026 student survey (2024 vs 2026, year-labeled bars), links to Concord's Data and At School. v11: October 19, 2026. "See upcoming events" now goes to Resources & Events. v10: October 19, 2026. Apricot action accent on the Join us button and primary actions. v9: October 19, 2026. Next event card now features the Nov 17 Horvath event. v8: October 13, 2026. First two gathering cards featured the Oct 15 event and a "more gatherings" card. v7: June 17, 2026. Stable filename: version tracked here, not in the filename. -->
 <html lang="en">
 <head>
@@ -51,7 +52,7 @@ header{background:rgba(192,202,191,.97);border-bottom:1px solid var(--line);}
 .sec-head{max-width:600px;margin-bottom:36px;}
 .sec-head h2{font-size:clamp(26px,4vw,38px);color:var(--forest);margin:14px 0 10px;}
 .sec-head p{font-size:15px;opacity:.85;}
-.gather-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.gather-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
 .gather-card{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:28px 26px;display:flex;flex-direction:column;}
 .gather-card .tag{font-weight:700;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--plum);margin-bottom:10px;}
 .gather-card h3{font-size:19px;color:var(--forest);margin-bottom:8px;}
@@ -230,6 +231,12 @@ b.querySelector('.ubar-x').addEventListener('click',function(){b.hidden=true;try
       <p>We're planning a series of gatherings for this school year. There are already wonderful events and resources in our area. Rather than repeat what others do well, we'll focus on filling the gaps with programming families are asking for, and we'll keep our community posted on what other great organizations are offering.</p>
     </div>
     <div class="gather-grid">
+      <div class="gather-card" id="coffee-card" data-ends="2026-12-11">
+        <span class="tag">Fri, Dec 11 &middot; 10:30 am</span>
+        <h3>Coffee &amp; Conversation</h3>
+        <p>A relaxed community coffee to keep talking about Dr. Jared Cooney Horvath's recent visit and what it could mean for our kids. Whether you were there or not, all are welcome. Trustees' Room, Concord Free Public Library. No registration needed.</p>
+        <span class="when"><a href="itc-resources.html#next-event" style="text-decoration:underline;">See the details</a> &nbsp;&middot;&nbsp; <a href="https://www.youtube.com/watch?v=WDxTd9g9TrU" target="_blank" rel="noopener" style="text-decoration:underline;">Watch the talk</a></span>
+      </div>
       <div class="gather-card">
         <span class="tag">Coming up</span>
         <h3>More gatherings this year</h3>
@@ -245,6 +252,8 @@ b.querySelector('.ubar-x').addEventListener('click',function(){b.hidden=true;try
     </div>
   </div>
 </section>
+
+<script>(function(){var c=document.getElementById('coffee-card');if(!c)return;var d=new Date(),t=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(t>c.getAttribute('data-ends'))c.remove();})();</script>
 
 <section class="block questions">
   <div class="wrap">
