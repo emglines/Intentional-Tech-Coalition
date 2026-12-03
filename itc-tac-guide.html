@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!-- itc-tac-guide, v1, December 3, 2026. Step-by-step guide for parents in any district on starting a Technology Advisory Committee. Drafted from the TAC card set aside from At School on Oct 25 (SAVED-SECTIONS-not-live.html): who's on it, how it works, what it delivers. Massachusetts Open Meeting Law generalized to "your state's open meeting law." Linked from Resources > Tools & materials. -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Start a Technology Advisory Committee | The Intentional Tech Coalition</title>
+<meta name="description" content="A step-by-step guide for parents in any school district on starting a Technology Advisory Committee.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200..600;1,9..144,200..500&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#C0CABF;--sage-dk:#A9B6A6;--forest:#3F5138;--forest-2:#5F6D57;--plum:#463347;--plum-dk:#382839;--ink:#242321;--cream:#E5E0DA;--paper:#F4F1EC;--white:#FBFAF7;--line:rgba(63,81,56,.22);--clay:#E9935E;--clay-dk:#925938;--clay-tint:#FBE9DF;--serif:'Fraunces',Georgia,serif;--sans:'Hanken Grotesk',system-ui,sans-serif;--r:4px;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased;}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px;}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.08;}
+a{color:inherit;text-decoration:none;}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--forest-2);}
+.eyebrow::before{content:"";height:1px;width:22px;background:var(--forest-2);opacity:.55;}
+.btn{display:inline-block;border:none;cursor:pointer;font-family:var(--sans);font-weight:600;font-size:13px;border-radius:999px;padding:10px 22px;background:var(--clay);color:var(--plum);text-decoration:none;}
+.btn.ghost{background:transparent;color:var(--forest);border:1.5px solid var(--forest);}
+.btn.sm{font-size:12px;padding:7px 16px;}
+.wm{display:inline-flex;flex-direction:column;align-items:center;text-align:center;text-decoration:none;}
+.wm .the{font-family:var(--serif);font-weight:300;font-size:11px;color:var(--forest-2);line-height:1;letter-spacing:.06em;margin-bottom:1px;}
+.wm .main{font-family:var(--serif);font-weight:400;font-size:17px;color:var(--forest);line-height:1.04;letter-spacing:-.01em;}
+.wm .rule-row{display:flex;align-items:center;gap:7px;margin-top:4px;}
+.wm .rule-row span{font-family:var(--sans);font-size:7.5px;font-weight:600;letter-spacing:.38em;color:var(--forest-2);}
+.wm .rule-row::before,.wm .rule-row::after{content:"";height:1px;width:20px;background:var(--forest-2);opacity:.5;}
+footer .wm .the{color:var(--sage);opacity:.65;}
+footer .wm .main{color:var(--sage);}
+footer .wm .rule-row span{color:var(--sage);opacity:.7;}
+footer .wm .rule-row::before,footer .wm .rule-row::after{background:var(--sage);opacity:.4;}
+header{background:rgba(192,202,191,.97);border-bottom:1px solid var(--line);}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:960px;margin:0 auto;}
+.menu{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:500;}
+.menu a{color:var(--ink);opacity:.8;}
+.menu a[aria-current]{opacity:1;font-weight:700;color:var(--forest);border-bottom:2px solid var(--forest);padding-bottom:2px;}
+.menu .btn{padding:8px 18px;opacity:1;background:var(--plum);color:var(--paper);}
+.nav-toggle{display:none;}.hamburger{display:none;}
+
+/* Pagehead */
+.pagehead{background:var(--sage);padding:56px 0 52px;}
+.pagehead h1{font-size:clamp(30px,5vw,50px);color:var(--plum);margin:16px 0 16px;max-width:680px;}
+.pagehead p.lede{font-size:clamp(15px,2vw,18px);max-width:640px;opacity:.9;}
+.block{padding:60px 0;}
+.sec-head{max-width:620px;margin-bottom:30px;}
+.sec-head h2{font-size:clamp(26px,4vw,36px);color:var(--forest);margin:14px 0 10px;}
+.sec-head p{font-size:15px;opacity:.85;}
+footer{background:var(--ink);color:#cfd3cb;padding:48px 0 32px;}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;}
+footer p{font-size:13px;line-height:1.6;opacity:.8;margin-top:12px;max-width:36ch;}
+footer h4{font-family:var(--sans);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#9aa392;margin-bottom:10px;}
+footer a{display:block;color:#cfd3cb;font-size:13px;margin-bottom:7px;opacity:.85;}
+.fineprint{margin-top:22px;font-size:11px;opacity:.55;}
+.venn{display:block;}
+.venn circle{fill:none;}
+.venn text{font-family:var(--serif);font-style:italic;text-anchor:middle;dominant-baseline:central;}
+.venn.ondark .c-fam{stroke:var(--sage);}
+.venn.ondark .c-sch{stroke:#C9ADCB;}
+.venn.ondark .c-com{stroke:var(--sage-dk);}
+.venn.ondark text{fill:var(--paper);}
+.foot-mark{display:flex;justify-content:center;margin-top:34px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12);}
+.foot-mark .venn{width:146px;height:146px;}
+/* TAC guide */
+.pagehead .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;}
+.what{background:var(--white);border-bottom:1px solid var(--line);}
+.what .def{font-family:var(--serif);font-size:clamp(19px,2.4vw,23px);line-height:1.45;color:var(--plum);max-width:760px;margin-bottom:28px;}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.trio div{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--forest);border-radius:var(--r);padding:20px 22px;}
+.trio h3{font-size:19px;color:var(--forest);margin-bottom:8px;}
+.trio p{font-size:13.5px;line-height:1.6;}
+.steps{list-style:none;counter-reset:st;display:grid;gap:14px;}
+.steps li{counter-increment:st;display:grid;grid-template-columns:46px 1fr;gap:18px;background:var(--white);border:1px solid var(--line);border-radius:6px;padding:22px 24px;}
+.steps li::before{content:counter(st);width:42px;height:42px;border-radius:50%;background:var(--plum);color:var(--paper);font-family:var(--serif);font-size:20px;display:flex;align-items:center;justify-content:center;}
+.steps h3{font-size:21px;color:var(--plum);margin:6px 0 8px;line-height:1.2;}
+.steps p{font-size:14.5px;line-height:1.65;}
+.steps p+p{margin-top:8px;}
+.steps a{font-weight:600;color:var(--clay-dk);border-bottom:1.5px solid var(--clay);}
+.steps .eg{margin-top:12px;background:var(--clay-tint);border-radius:var(--r);padding:11px 15px;font-size:13.5px;}
+.outline{background:var(--cream);}
+.ol-box{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--clay);border-radius:6px;padding:26px 28px;}
+.ol-box dl{display:grid;grid-template-columns:200px 1fr;gap:14px 24px;}
+.ol-box dt{font-family:var(--serif);font-size:17px;color:var(--plum);}
+.ol-box dd{font-size:14px;line-height:1.6;}
+.ol-acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;}
+.closing{max-width:640px;}
+.closing h2{font-size:clamp(24px,3.5vw,32px);color:var(--forest);margin:14px 0 10px;}
+.closing p{font-size:15px;margin-bottom:18px;}
+@media(max-width:760px){.trio{grid-template-columns:1fr;}.steps li{grid-template-columns:1fr;gap:6px;padding:20px 18px;}.ol-box{padding:22px 18px;}.ol-box dl{grid-template-columns:1fr;gap:4px;}.ol-box dd{margin-bottom:12px;}}
+@media print{
+  body{background:#fff;}
+  .ubar,header,footer,.pagehead .acts,.ol-acts,.closing{display:none !important;}
+  .block,.pagehead{padding:18px 0;background:#fff !important;}
+  .steps li,.trio div,.ol-box{break-inside:avoid;}
+}
+@media(max-width:760px){
+  header{position:relative;}
+  .hamburger{display:flex;align-items:center;font-size:22px;line-height:1;cursor:pointer;color:var(--forest);padding:4px 8px;user-select:none;}
+  .menu{display:none;position:absolute;top:100%;left:0;right:0;background:rgba(192,202,191,.97);flex-direction:column;padding:14px 24px 20px;gap:0;border-bottom:1px solid var(--line);z-index:100;}
+  .menu a{display:block;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px;}
+  .menu .btn{display:block;text-align:center;margin-top:14px;border-bottom:none;padding:11px 22px;}
+  .nav-toggle:checked~.menu{display:flex;}
+  .wrap{padding:0 16px;}
+  footer .grid{grid-template-columns:1fr;gap:28px;}
+}
+</style>
+<style>
+/* Three urgent steps banner (Nov 18, 2026; replaced the Horvath event banner). Not on itc-petition.html. */
+.ubar{background:#3F5138;color:#F4F1EC;border-bottom:2px solid #E9935E;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:13px;line-height:1.4;position:relative;}
+.ubar-in{max-width:1200px;margin:0 auto;padding:9px 48px 9px 24px;display:flex;align-items:center;justify-content:center;gap:6px 14px;flex-wrap:wrap;text-align:center;}
+.ubar-k{font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#F6C9A9;white-space:nowrap;}
+.ubar-t strong{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:14.5px;color:#fff;}
+.ubar-a{display:inline-block;background:#E9935E;color:#463347;font-weight:700;font-size:12px;border-radius:999px;padding:5px 14px;text-decoration:none;white-space:nowrap;}
+.ubar-a:hover{background:#F0A673;}
+.ubar-x{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;border:none;color:#C0CABF;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px;}
+.ubar[hidden]{display:none;}
+@media(max-width:620px){.ubar-w{display:none;}.ubar-in{padding:8px 40px 8px 16px;}}
+</style>
+</head>
+<body>
+<!-- Three urgent steps banner (Nov 18, 2026) -->
+<div class="ubar" id="ubar" role="region" aria-label="Add your name">
+  <div class="ubar-in">
+    <span class="ubar-k">Add your name</span>
+    <span class="ubar-t"><strong>Three urgent steps we're asking the districts to take</strong><span class="ubar-w"> for K-8 internet filtering, AI, and a K-12 EdTech audit.</span></span>
+    <a class="ubar-a" href="itc-petition.html">Add your name</a>
+  </div>
+  <button type="button" class="ubar-x" aria-label="Hide this announcement">&times;</button>
+</div>
+<script>
+(function(){var b=document.getElementById('ubar');if(!b)return;
+try{if(sessionStorage.getItem('itc-ubar-hidden')){b.hidden=true;}}catch(e){}
+b.querySelector('.ubar-x').addEventListener('click',function(){b.hidden=true;try{sessionStorage.setItem('itc-ubar-hidden','1');}catch(e){}});})();
+</script>
+
+<header>
+  <div class="nav">
+    <a href="itc-homepage.html" class="wm">
+      <span class="the">The</span>
+      <span class="main">Intentional<br>Tech Coalition</span>
+      <span class="rule-row"><span>CONCORD</span></span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="hamburger" aria-label="Open menu">&#9776;</label>
+    <nav class="menu">
+      <a href="itc-at-school.html">At School</a>
+      <a href="itc-at-home.html">At Home</a>
+      <a href="itc-take-action.html">Take Action</a>
+      <a href="itc-survey.html">Concord's Data</a>
+      <a href="itc-resources.html" aria-current="page">Resources &amp; Events</a>
+      <a href="itc-join.html" class="btn">Join us</a>
+    </nav>
+  </div>
+</header>
+
+<section class="pagehead">
+  <div class="wrap">
+    <span class="eyebrow">Resources &middot; Step-by-step guide</span>
+    <h1>How to start a Technology Advisory Committee</h1>
+    <p class="lede">A guide for parents in any school district who would like technology decisions made in the open, with families, educators, and students at the table. Take what's useful and adapt it to fit your town.</p>
+    <div class="acts">
+      <a class="btn" href="#steps">See the steps</a>
+      <button type="button" class="btn ghost js-print">Print this guide</button>
+    </div>
+  </div>
+</section>
+
+<section class="block what" id="what">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The idea</span>
+      <h2>What a Technology Advisory Committee is</h2>
+    </div>
+    <p class="def">A time-limited public body of school committee members, educators, students, families, and expert advisors that reviews the evidence, gathers community input, and recommends long-term technology policy to the school committee. It advises. The school committee makes all final decisions.</p>
+    <div class="trio">
+      <div>
+        <h3>Who's on it</h3>
+        <p>School committee members, district administrators, principals, teachers, students, parents and community members, and expert advisors in child development, data privacy, education research, mental health, and law.</p>
+      </div>
+      <div>
+        <h3>How it works</h3>
+        <p>Over a set term, such as one school year, it reviews district documents and current research, hears from experts, and gathers public input through open sessions. As a public body, it typically follows your state's open meeting law: posted agendas, open meetings, and minutes.</p>
+      </div>
+      <div>
+        <h3>What it delivers</h3>
+        <p>A district-wide technology resolution, school-level EdTech and AI policy recommendations, clear decision procedures, reporting practices for families, and advice on long-term oversight and budgeting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="steps">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Step by step</span>
+      <h2>Seven steps from idea to committee</h2>
+      <p>Every district is different, so treat these as a path, not a checklist. Most of the work happens before you ever stand up at a meeting.</p>
+    </div>
+    <ol class="steps">
+      <li><div>
+        <h3>Learn what your district already has</h3>
+        <p>Many districts already have a technology committee, a technology plan, or policies on devices and student data privacy. Read them. Find out who sits on any existing committee, how often it meets, and whether families can attend.</p>
+        <p>A new committee should build on what's already there, not compete with it. If an active committee exists, opening it up to families may be the right first step.</p>
+      </div></li>
+      <li><div>
+        <h3>Find your people</h3>
+        <p>Gather a few other parents who share the concern, and a teacher or two if you can. A small, steady group carries more weight than a single voice, and it lets you share the work.</p>
+      </div></li>
+      <li><div>
+        <h3>Show that families want it</h3>
+        <p>A short survey of families gives you something concrete to bring to district leaders. Ask what families worry about, what they'd like to know, and whether they'd value a committee like this.</p>
+        <p class="eg">In Concord, 58 of 71 families who answered our community survey said a K-8 Technology Advisory Committee would be "extremely valuable." <a href="itc-survey.html">See Concord's Data</a></p>
+      </div></li>
+      <li><div>
+        <h3>Write a one-page proposal</h3>
+        <p>Put the idea on a single page: why families are asking for it, who would serve, how long it would run, how it would work, and what it would deliver. Keep it short enough to read in a few minutes. <a href="#outline">Use the outline below</a>.</p>
+      </div></li>
+      <li><div>
+        <h3>Talk with district leaders first</h3>
+        <p>Before going public, ask for a meeting with your superintendent or a school committee member. Share the proposal as an offer to help, and ask how it could fit with work already under way.</p>
+        <p>Leaders are more likely to support an idea they helped shape. Listen for their concerns, and be ready to adjust the details.</p>
+      </div></li>
+      <li><div>
+        <h3>Bring it to the school committee</h3>
+        <p>The school committee, or the superintendent, is usually the one who can create the committee and write its charge: its purpose, its members, and its timeline. Send your proposal to the full school committee and ask that it be discussed at a meeting.</p>
+        <p>Speak during public comment, and bring other families to speak or simply attend. A full room shows there's support, even when you're not the one at the microphone.</p>
+      </div></li>
+      <li><div>
+        <h3>Help it succeed once it exists</h3>
+        <p>Offer to serve, or suggest experts who could. Attend the open sessions, encourage other families to give input, and share what the committee is learning with your community. Its recommendations will carry more weight if families have been part of the process.</p>
+      </div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block outline" id="outline">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Step 4, in detail</span>
+      <h2>A one-page proposal outline</h2>
+      <p>Fill in each part in a sentence or two. Plain language works best.</p>
+    </div>
+    <div class="ol-box">
+      <dl>
+        <dt>Why now</dt>
+        <dd>What families in your district are noticing and asking about. Include any survey results.</dd>
+        <dt>What we're proposing</dt>
+        <dd>A time-limited Technology Advisory Committee that reviews the evidence, gathers community input, and recommends long-term technology policy. The school committee keeps all final decisions.</dd>
+        <dt>Who would serve</dt>
+        <dd>School committee members, administrators, principals, teachers, students, parents, community members, and expert advisors. Suggest how many of each.</dd>
+        <dt>How long</dt>
+        <dd>A set term, such as one school year, with a final report at the end.</dd>
+        <dt>How it would work</dt>
+        <dd>Open meetings, a review of district documents and current research, expert presentations, and public input sessions.</dd>
+        <dt>What it would deliver</dt>
+        <dd>A district-wide technology resolution, school-level EdTech and AI policy recommendations, clear decision procedures, reporting practices for families, and advice on long-term oversight and budgeting.</dd>
+        <dt>How families will help</dt>
+        <dd>What your group can offer: volunteers, expert contacts, help gathering family input.</dd>
+      </dl>
+      <div class="ol-acts">
+        <button type="button" class="btn js-copy">Copy the outline</button>
+        <button type="button" class="btn ghost js-print">Print this guide</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap"><div class="closing">
+    <span class="eyebrow">Compare notes</span>
+    <h2>Working on this in your town?</h2>
+    <p>We'd be glad to hear how it's going and share what we've learned. You don't need to be part of the coalition to get in touch.</p>
+    <a class="btn" href="mailto:emily@intentionaltechcoalition.org?subject=Starting%20a%20Technology%20Advisory%20Committee">Email us</a>
+  </div></div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a href="itc-homepage.html" class="wm">
+          <span class="the">The</span>
+          <span class="main">Intentional<br>Tech Coalition</span>
+          <span class="rule-row"><span>CONCORD</span></span>
+        </a>
+        <p>Led by a team of Concord parents, working in partnership with local families, educators, and schools on intentional, research-informed technology choices.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="itc-at-school.html">At School</a>
+        <a href="itc-at-home.html">At Home</a>
+        <a href="itc-take-action.html">Take Action</a>
+        <a href="itc-survey.html">Concord's Data</a>
+        <a href="itc-resources.html">Resources &amp; Events</a>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <a href="itc-join.html">Join the coalition</a>
+        <a href="itc-volunteer-roles.html">Volunteer roles</a>
+        <a href="itc-take-action.html#speak">Speak at a meeting</a>
+        <a href="mailto:concordschoolcommittee@concordps.org">Email the school committee</a>
+        <a href="mailto:emily@intentionaltechcoalition.org">Contact us</a>
+      </div>
+    </div>
+    <div class="foot-mark">
+      <svg class="venn ondark" viewBox="0 0 100 100" aria-hidden="true"><circle class="c-fam" cx="33.5" cy="40.5" r="26" stroke-width="2.2"/><circle class="c-sch" cx="66.5" cy="40.5" r="26" stroke-width="2.2"/><circle class="c-com" cx="50" cy="69.1" r="26" stroke-width="2.2"/><text x="25.7" y="36" font-size="7.7">family</text><text x="74.3" y="36" font-size="7.7">school</text><text x="50" y="78.1" font-size="7.7">community</text></svg>
+    </div>
+    <div class="fineprint">© 2026 The Intentional Tech Coalition. A volunteer parent group in Concord, MA.</div>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.js-print').forEach(function(b){b.addEventListener('click',function(){window.print();});});
+document.querySelectorAll('.js-copy').forEach(function(b){b.addEventListener('click',function(){
+  var t='Technology Advisory Committee: one-page proposal\n\n'+Array.prototype.map.call(document.querySelectorAll('.ol-box dt'),function(dt){return dt.textContent+'\n'+dt.nextElementSibling.textContent;}).join('\n\n');
+  var done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o;},1600);};
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(done);}
+});});
+</script>
+</body>
+</html>
